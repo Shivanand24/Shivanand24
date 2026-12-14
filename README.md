@@ -9,6 +9,12 @@
 </picture>
 
 <div align="center">
+  <h1>Shivanand</h1>
+  <p><strong>Full-Stack & Backend Developer</strong> · Building <strong>FlashFeed</strong>, <strong>AI Test Automation</strong>, and <strong>Semantrix AI</strong></p>
+
+  <a href="https://github.com/Shivanand24">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
   <a href="https://www.linkedin.com/in/shivanand2403/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -19,17 +25,25 @@
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="https://github.com/Shivanand24/Shivanand_Resume">
-    <img src="https://img.shields.io/badge/Resume-181717?style=for-the-badge&logo=github&logoColor=white" alt="Resume" />
+    <img src="https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
   </a>
 </div>
 
 <br />
 
+### Up close
+
+<a href="https://github.com/Shivanand24/Semantrix"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=0&r=Semantrix&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=0&r=Semantrix&mode=dark&v=2026-11-11" width="49%" alt="Semantrix: " /></picture></a> <a href="https://github.com/Shivanand24/FLashFeed"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=1&r=FLashFeed&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=1&r=FLashFeed&mode=dark&v=2026-11-11" width="49%" alt="FLashFeed: " /></picture></a>
+<a href="https://ai-test-automation-agent-eight.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=2&r=ai-test-automation-agent&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=2&r=ai-test-automation-agent&mode=dark&v=2026-11-11" width="49%" alt="AI Test Automation Agent: " /></picture></a> <a href="https://zerodha-dashboard-n39g.onrender.com/"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=3&r=zerodha-dashboard&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=3&r=zerodha-dashboard&mode=dark&v=2026-11-11" width="49%" alt="Full-Stack Stock Trading Dashboard: " /></picture></a>
+
+---
+
 ### About Me
 
 Full-Stack and AI Developer experienced in building production-grade, event-driven backends and AI-powered engines spanning Node.js, Kafka, and vector-search/LLM pipelines. Proven record of shipping 4+ end-to-end projects—from a real-time semantic deduplication engine with sub-cent-per-10K-record LLM costs, to a Kafka-based notification backend sustaining 700+ req/s, to AI-driven test automation and a full-stack trading dashboard—combining strong backend architecture with practical AI integration and measurable performance gains.
 
-- 🔭 Currently refining **Semantrix AI**, an automated semantic deduplication and clustering engine
+- 🔭 Currently refining **[Semantrix AI](https://semantrix.netlify.app/)**, an automated semantic deduplication and clustering engine
+- ⚡ Engineering event-driven pipelines on **[FlashFeed](https://github.com/Shivanand24/FLashFeed)** & autonomous browser workflows on **[AI Test Automation Agent](https://ai-test-automation-agent-eight.vercel.app/)**
 - 🌱 Open to **Software Engineering, Backend, Full-Stack, and AI Engineering** roles & internships
 - ☁️ Certified **AWS Academy Graduate (Cloud Foundations)** & **Oracle Cloud Infrastructure Foundations Associate**
 
@@ -50,7 +64,7 @@ Full-Stack and AI Developer experienced in building production-grade, event-driv
 
 ### Featured Projects
 
-- **[Semantrix AI](https://github.com/Shivanand24/Semantrix)** (`semantrix.netlify.app`) — Real-time semantic deduplication and clustering engine built with FastAPI, Qdrant, ONNX (`fastembed`), and multi-LLM adjudication achieving sub-cent-per-10K-record LLM costs.
+- **[Semantrix AI](https://github.com/Shivanand24/Semantrix)** ([Live](https://semantrix.netlify.app/)) — Real-time semantic deduplication and clustering engine built with FastAPI, Qdrant, ONNX (`fastembed`), and multi-LLM adjudication achieving sub-cent-per-10K-record LLM costs.
 - **[FlashFeed](https://github.com/Shivanand24/FLashFeed)** — Event-driven notification and activity pipeline powered by Node.js, Apache Kafka, Redis, PostgreSQL, and Docker, load-tested across 85,700+ requests sustaining ~726 req/s with a 0% error rate.
 - **[AI Test Automation Agent](https://ai-test-automation-agent-eight.vercel.app/)** — Autonomous browser testing platform built with Next.js, TypeScript, Groq AI, Playwright, and Browserbase that cuts test-suite creation time by 60%.
 - **[Full-Stack Stock Trading Dashboard](https://zerodha-dashboard-n39g.onrender.com/)** — Portfolio tracking and analytics web app built with React, Node.js, Express, MongoDB Atlas, and JWT authentication.
@@ -69,15 +83,11 @@ B.Tech in Computer Science and Engineering · **CGPA:** `8.45 / 10`
   <img src="https://www.gitskins.com/api/section/atlas-about?username=shivanand24&mode=dark&v=2026-11-11" width="100%" alt="About shivanand24: Open-source maintainer" />
 </picture>
 
-### Up close
-
-<a href="https://github.com/Shivanand24/yubi-challenge-submission"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=0&r=yubi-challenge-submission&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=0&r=yubi-challenge-submission&mode=dark&v=2026-11-11" width="49%" alt="yubi-challenge-submission: " /></picture></a> <a href="https://github.com/Shivanand24/Semantrix"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=1&r=Semantrix&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=1&r=Semantrix&mode=dark&v=2026-11-11" width="49%" alt="Semantrix: " /></picture></a>
-<a href="https://github.com/Shivanand24/arduino-solar-EcoBot-autonomous-garbage-collector"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=2&r=arduino-solar-EcoBot-autonomous-garbage-collector&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=2&r=arduino-solar-EcoBot-autonomous-garbage-collector&mode=dark&v=2026-11-11" width="49%" alt="arduino-solar-EcoBot-autonomous-garbage-collector: " /></picture></a> <a href="https://github.com/Shivanand24/Shivanand_Resume"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=3&r=Shivanand_Resume&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivanand24&i=3&r=Shivanand_Resume&mode=dark&v=2026-11-11" width="49%" alt="Shivanand_Resume: " /></picture></a>
-
-<picture>
+<a href="https://github.com/Shivanand24?tab=overview"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=shivanand24&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/atlas-log?username=shivanand24&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+</picture></a>
 
 <div align="center">
-  <sub>Project Map · drawn from my public repositories · made with <a href="
+  <sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shivanand24">GitSkins</a></sub>
+</div>
